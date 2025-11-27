@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USA HyperElite Careers</title>
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    /* Floating gradient orbs */
+    .orb {
+      position: fixed;
+      width: 350px;
+      height: 350px;
+      filter: blur(120px);
+      opacity: 0.55;
+      border-radius: 50%;
+      animation: drift 18s infinite linear;
+      z-index: -1;
+    }
+
+    .orb1 { background: #ff0048; top: -40px; left: -60px; }
+    .orb2 { background: #00e1ff; bottom: -50px; right: -40px; animation-delay: 3s; }
+    .orb3 { background: #7a00ff; top: 40%; left: 30%; animation-delay: 6s; }
+
+    @keyframes drift {
+      0% { transform: translateY(0) translateX(0); }
+      50% { transform: translateY(-60px) translateX(40px); }
+      100% { transform: translateY(0) translateX(0); }
+    }
+
+    /* Header */
+    .hero {
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.6rem;
+      background: linear-gradient(90deg, #ff006a, #00f9ff, #a000ff);
+      -webkit-background-clip: text;
+      color: transparent;
+      font-weight: 800;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.8;
+      margin-top: 10px;
+    }
+
+    /* Active user notification */
+    .active-user-box {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      background: rgba(255,255,255,0.15);
+      padding: 10px 18px;
+      border-radius: 12px;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      animation: popIn 0.6s ease forwards;
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.6); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    .pulse-dot {
+      width: 10px;
+      height: 10px;
+      background: #00ffae;
+      border-radius: 50%;
+      animation: pulse 1.3s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.6); opacity: 0.5; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* Category section */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.06);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 18px;
+      padding: 16px;
+      transition: 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px) scale(1.02);
+      background: rgba(255,255,255,0.12);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .card h3 {
+      margin: 15px 0 5px;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 18px;
+      background: linear-gradient(45deg, #ff006a, #00f9ff);
+      border-radius: 8px;
+      font-weight: bold;
+      text-decoration: none;
+      color: #000;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      opacity: 0.75;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="active-user-box">
+    <div class="pulse-dot"></div>
+    Active Users: <span id="activeCount">34</span>
+  </div>
+
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+
+  <section class="hero">
+    <h1>🚀 USA HyperElite Job Network</h1>
+    <p>Next-level job listings designed with futuristic UI</p>
+  </section>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://i.ibb.co.com/G3xLp6sM/dfdfsa.jpg" />
+      <h3>HigherIncomeJobs - Medical Jobs</h3>
+      <p>Salary Range: $18–$44/hr</p>
+      <a class="btn" href="https://click2daff.com/click?o=3728&p=9209&s2=dsfds">Apply</a>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ibb.co.com/S4vGsTwp/362046-1846x1254-jpgdfdf.jpg" />
+      <h3>OnlyGreatJobs - Food Taster</h3>
+      <p>Salary Range: $16–$47/hr</p>
+      <a class="btn" href="https://click2daff.com/click?o=3729&p=9209&s1=rww">Apply</a>
+    </div>
+
+    <div class="card">
+      <img src="https://i.ibb.co.com/yFt1Vv86/Chat-GPT-Image-Nov-17-2025-02-40-14-AM.png"  />
+      <h3>OnlyGreatJobs - UPS </h3>
+      <p>Salary Range: $19–$50/hr</p>
+      <a class="btn" href="https://click2daff.com/click?o=3758&p=9209&s5=bhtr">Apply</a>
+    </div>
+
+    <div class="card">
+      <img src="https://www.bloggingmile.com/wp-content/uploads/2020/06/best-work-from-home-jobs.jpg" />
+      <h3>HigherIncomeJobs - Work From Home </h3>
+      <p>Salary Range: $20–$55/hr</p>
+      <a class="btn" href="https://click2daff.com/click?o=3734&p=9209&s2=bdd">Apply</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.careerindia.com/img/2023/06/jobs-at-airport-1-1686570149.jpg" />
+      <h3>HigherIncomeJobs - Driver Jobs</h3>
+      <p>Salary Range: $140–$300/hr</p>
+      <a class="btn" href="https://click2daff.com/click?o=3733&p=9209&s3=vvv">Apply</a>
+    </div>
+
+  </div>
+
+  <footer>
+
+  </footer>
+
+  <div class="trusted-review-box" style="position: fixed; bottom: 20px; right: 20px; background: linear-gradient(45deg, red, green, blue); padding: 12px 20px; border-radius: 14px; color: #fff; font-weight: bold; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2); animation: popIn 0.6s ease forwards; box-shadow: 0 0 20px rgba(255,255,255,0.3);">
+    ⭐ Trusted Reviews: 4.9/5
+  </div>
+
+</body>
+</html>
